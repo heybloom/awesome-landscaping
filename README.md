@@ -71,6 +71,7 @@ Tools for calculating material quantities, blueprint measurements, and analyzing
 *   [Stack Takeoff](https://www.stackct.com) - Cloud-based takeoff and estimating tool for measuring blueprints and plans. [Commercial]
 
 ---
+*   [Gravel Calculator](https://gravel-calculator-six.vercel.app/) - Free gravel quantity calculator: area and finished depth to cubic yards, US tons and bag counts for paths, patios and beds. [Free]
 
 ## Scheduling & Crew Management
 
